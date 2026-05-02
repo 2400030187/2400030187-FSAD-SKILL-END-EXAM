@@ -1,0 +1,2 @@
+create database fsadendexam;
+use fsadendexam;
